@@ -38,7 +38,6 @@ Before you begin, you'll need:
 * Rufus
 * Ventoy
 * Fedora Media Writer
-* Iso Image Writer from Bazaar
 
 ---
 
