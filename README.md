@@ -36,7 +36,7 @@ Before you begin, you'll need:
 ### Alternative Tools
 
 * Rufus
-* Ventoy
+* Ventoy - Recommended If You Flash ISO's Frequently 
 * Fedora Media Writer
 
 ---
