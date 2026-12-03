@@ -62,7 +62,7 @@ Before you begin, you'll need:
 
 Once the live environment loads:
 
-1. Select **Install Your Linux Distribution**.
+1. Select **Install ValoraOS**.
 2. Choose your language and keyboard layout.
 3. Select your time zone.
 4. Continue to disk setup.
